@@ -1,0 +1,47 @@
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# Neon local configuration
+.neon
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# SQLite databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Node
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Neon CLI development files
+/neon.ts
+/package.json
+/package-lock.json
+
+# Local Docker development configuration
+/docker-compose.yml
